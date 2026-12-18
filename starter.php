@@ -248,6 +248,12 @@ $sewaSelesai = (int)$r4[0]['c'];
                 <p>Laporan</p>
               </a>
             </li>
+            <li class="nav-item">
+              <a href="./logout.php" class="nav-link">
+                <i class="nav-icon bi bi-box-arrow-right"></i>
+                <p>Logout</p>
+              </a>
+            </li>
             </ul>
             <!--end::Sidebar Menu-->
           </nav>

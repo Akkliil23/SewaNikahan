@@ -1,4 +1,16 @@
-<?php require_once 'auth.php'; ?>
+<?php
+require_once 'auth.php';
+
+if (!isset($_SESSION['user_id'])) {
+    header("Location: login.php");
+    exit;
+}
+
+if (($_SESSION['role'] ?? '') === 'admin') {
+    header("Location: starter.php");
+    exit;
+}
+?>
 <!doctype html>
 <html lang="id">
 <head>
